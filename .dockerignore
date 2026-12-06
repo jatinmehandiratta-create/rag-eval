@@ -1,0 +1,11 @@
+.venv/
+.git/
+.github/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+evals/runs/
+qdrant_storage/
+README.md

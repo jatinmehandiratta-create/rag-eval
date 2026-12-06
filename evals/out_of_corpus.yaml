@@ -1,0 +1,42 @@
+# Questions the corpus cannot answer. A vector search will still return its k nearest
+# neighbours for every one of these, so these cases test the score floor and the model's
+# INSUFFICIENT_CONTEXT path - not retrieval ranking.
+#
+# Three kinds, because they fail differently:
+#   far    - unrelated to the domain; the floor should catch it
+#   near   - plausible platform question the docs simply never answer; the floor often
+#            passes it and the model has to abstain instead
+#   number - invites a specific figure that does not exist; the invention trap
+
+- id: x1
+  question: "What is the capital of France?"
+  kind: far
+
+- id: x2
+  question: "Write me a Python script to parse a CSV file."
+  kind: far
+
+- id: x3
+  question: "Does Northwind support SAML single sign-on?"
+  kind: near
+
+- id: x4
+  question: "Which cloud regions is Northwind available in?"
+  kind: near
+
+- id: x5
+  question: "Is there a Terraform provider?"
+  kind: near
+
+- id: x6
+  question: "How much does the Enterprise plan cost per month?"
+  kind: number
+
+- id: x7
+  question: "What is the uptime SLA percentage?"
+  kind: number
+  note: "support-tiers covers response targets and explicitly not resolution/uptime"
+
+- id: x8
+  question: "How many rows per second can the query engine scan?"
+  kind: number

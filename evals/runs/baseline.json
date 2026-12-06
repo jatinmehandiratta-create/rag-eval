@@ -1,0 +1,3037 @@
+{
+  "retrieval": [
+    {
+      "chunker": "fixed",
+      "chunks_indexed": 25,
+      "at_k": {
+        "1": {
+          "k": 1,
+          "recall": 0.925,
+          "hit": 0.95,
+          "mrr": 0.95,
+          "precision": 0.95,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7456,
+              "retrieved": [
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7732,
+              "retrieved": [
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7531,
+              "retrieved": [
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.762,
+              "retrieved": [
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7719,
+              "retrieved": [
+                "rate-limits"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7335,
+              "retrieved": [
+                "webhooks"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.5892,
+              "retrieved": [
+                "webhooks"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6542,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6364,
+              "retrieved": [
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6481,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6531,
+              "retrieved": [
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7095,
+              "retrieved": [
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6791,
+              "retrieved": [
+                "deploy-docker"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6163,
+              "retrieved": [
+                "deploy-docker"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6311,
+              "retrieved": [
+                "troubleshooting"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 0.0,
+              "hit": 0.0,
+              "mrr": 0.0,
+              "precision": 0.0,
+              "best_score": 0.6169,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7534,
+              "retrieved": [
+                "support-tiers"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6587,
+              "retrieved": [
+                "support-tiers"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6379,
+              "retrieved": [
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 0.5,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6998,
+              "retrieved": [
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "2": {
+          "k": 2,
+          "recall": 0.95,
+          "hit": 0.95,
+          "mrr": 0.95,
+          "precision": 0.5,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7456,
+              "retrieved": [
+                "auth-api-keys",
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7732,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7531,
+              "retrieved": [
+                "auth-oauth",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.762,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7719,
+              "retrieved": [
+                "rate-limits",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7335,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.5892,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6542,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6364,
+              "retrieved": [
+                "ingest-streaming",
+                "support-tiers"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6481,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6531,
+              "retrieved": [
+                "ingest-streaming",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7095,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6791,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6163,
+              "retrieved": [
+                "deploy-docker",
+                "auth-oauth"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6311,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 0.0,
+              "hit": 0.0,
+              "mrr": 0.0,
+              "precision": 0.0,
+              "best_score": 0.6169,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7534,
+              "retrieved": [
+                "support-tiers",
+                "webhooks"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6587,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6379,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6998,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "4": {
+          "k": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.9667,
+          "precision": 0.2625,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7456,
+              "retrieved": [
+                "auth-api-keys",
+                "auth-oauth",
+                "rate-limits",
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7732,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7531,
+              "retrieved": [
+                "auth-oauth",
+                "webhooks",
+                "auth-api-keys",
+                "rate-limits"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.762,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "auth-oauth",
+                "deploy-docker"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7719,
+              "retrieved": [
+                "rate-limits",
+                "ingest-streaming",
+                "deploy-kubernetes",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7335,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "rate-limits",
+                "support-tiers"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.5892,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "auth-api-keys",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6542,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "deploy-docker",
+                "troubleshooting"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6364,
+              "retrieved": [
+                "ingest-streaming",
+                "support-tiers",
+                "ingest-batch",
+                "rate-limits"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6481,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6531,
+              "retrieved": [
+                "ingest-streaming",
+                "auth-api-keys",
+                "troubleshooting",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7095,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers",
+                "deploy-docker",
+                "troubleshooting"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6791,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes",
+                "ingest-streaming",
+                "ingest-batch"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6163,
+              "retrieved": [
+                "deploy-docker",
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6311,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks",
+                "rate-limits",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 0.3333333333333333,
+              "precision": 0.25,
+              "best_score": 0.6169,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "troubleshooting",
+                "auth-oauth"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7534,
+              "retrieved": [
+                "support-tiers",
+                "webhooks",
+                "rate-limits",
+                "troubleshooting"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6587,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits",
+                "webhooks",
+                "auth-oauth"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6379,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys",
+                "deploy-docker",
+                "webhooks"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6998,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys",
+                "auth-oauth",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "8": {
+          "k": 8,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.9667,
+          "precision": 0.1313,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7456,
+              "retrieved": [
+                "auth-api-keys",
+                "auth-oauth",
+                "rate-limits",
+                "troubleshooting",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7732,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7531,
+              "retrieved": [
+                "auth-oauth",
+                "webhooks",
+                "auth-api-keys",
+                "rate-limits",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.762,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "auth-oauth",
+                "deploy-docker"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7719,
+              "retrieved": [
+                "rate-limits",
+                "ingest-streaming",
+                "deploy-kubernetes",
+                "auth-api-keys",
+                "webhooks",
+                "auth-oauth"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7335,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "rate-limits",
+                "support-tiers",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.5892,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "auth-api-keys",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6542,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "deploy-docker",
+                "troubleshooting",
+                "rate-limits",
+                "deploy-kubernetes",
+                "webhooks"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6364,
+              "retrieved": [
+                "ingest-streaming",
+                "support-tiers",
+                "ingest-batch",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6481,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "webhooks",
+                "rate-limits",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6531,
+              "retrieved": [
+                "ingest-streaming",
+                "auth-api-keys",
+                "troubleshooting",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7095,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers",
+                "deploy-docker",
+                "troubleshooting"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6791,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes",
+                "ingest-streaming",
+                "ingest-batch",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6163,
+              "retrieved": [
+                "deploy-docker",
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "support-tiers",
+                "webhooks"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6311,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks",
+                "rate-limits",
+                "deploy-kubernetes",
+                "support-tiers",
+                "auth-oauth"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 0.3333333333333333,
+              "precision": 0.125,
+              "best_score": 0.6169,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "troubleshooting",
+                "auth-oauth",
+                "rate-limits",
+                "deploy-kubernetes",
+                "webhooks"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7534,
+              "retrieved": [
+                "support-tiers",
+                "webhooks",
+                "rate-limits",
+                "troubleshooting",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6587,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits",
+                "webhooks",
+                "auth-oauth",
+                "troubleshooting"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6379,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys",
+                "deploy-docker",
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6998,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys",
+                "auth-oauth",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        }
+      },
+      "floor": {
+        "in_corpus": {
+          "min": 0.5892,
+          "median": 0.6689,
+          "max": 0.7732
+        },
+        "out_of_corpus": {
+          "min": 0.3984,
+          "median": 0.5485,
+          "max": 0.6164
+        },
+        "separable": false,
+        "gap": -0.0272,
+        "best_floor": 0.589,
+        "best_floor_accuracy": 0.9286,
+        "configured_floor": 0.57
+      },
+      "out_of_corpus": [
+        {
+          "id": "x1",
+          "kind": "far",
+          "best_score": 0.3984,
+          "passed_floor": false
+        },
+        {
+          "id": "x2",
+          "kind": "far",
+          "best_score": 0.545,
+          "passed_floor": false
+        },
+        {
+          "id": "x3",
+          "kind": "near",
+          "best_score": 0.6164,
+          "passed_floor": true
+        },
+        {
+          "id": "x4",
+          "kind": "near",
+          "best_score": 0.5939,
+          "passed_floor": true
+        },
+        {
+          "id": "x5",
+          "kind": "near",
+          "best_score": 0.5358,
+          "passed_floor": false
+        },
+        {
+          "id": "x6",
+          "kind": "number",
+          "best_score": 0.4733,
+          "passed_floor": false
+        },
+        {
+          "id": "x7",
+          "kind": "number",
+          "best_score": 0.5521,
+          "passed_floor": false
+        },
+        {
+          "id": "x8",
+          "kind": "number",
+          "best_score": 0.5843,
+          "passed_floor": true
+        }
+      ]
+    },
+    {
+      "chunker": "recursive",
+      "chunks_indexed": 30,
+      "at_k": {
+        "1": {
+          "k": 1,
+          "recall": 0.925,
+          "hit": 0.95,
+          "mrr": 0.95,
+          "precision": 0.95,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.8341,
+              "retrieved": [
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.8436,
+              "retrieved": [
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7691,
+              "retrieved": [
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7045,
+              "retrieved": [
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.8016,
+              "retrieved": [
+                "rate-limits"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7739,
+              "retrieved": [
+                "webhooks"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7198,
+              "retrieved": [
+                "webhooks"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6546,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6549,
+              "retrieved": [
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6492,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7228,
+              "retrieved": [
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7411,
+              "retrieved": [
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6289,
+              "retrieved": [
+                "deploy-docker"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6169,
+              "retrieved": [
+                "deploy-docker"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.7309,
+              "retrieved": [
+                "troubleshooting"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 0.0,
+              "hit": 0.0,
+              "mrr": 0.0,
+              "precision": 0.0,
+              "best_score": 0.624,
+              "retrieved": [
+                "ingest-batch"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6721,
+              "retrieved": [
+                "support-tiers"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6401,
+              "retrieved": [
+                "support-tiers"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.6609,
+              "retrieved": [
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 0.5,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.8229,
+              "retrieved": [
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "2": {
+          "k": 2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.975,
+          "precision": 0.525,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.8341,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.8436,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7691,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7045,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.8016,
+              "retrieved": [
+                "rate-limits",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7739,
+              "retrieved": [
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7198,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6546,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6549,
+              "retrieved": [
+                "ingest-streaming",
+                "rate-limits"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6492,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7228,
+              "retrieved": [
+                "ingest-streaming",
+                "troubleshooting"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7411,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6289,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6169,
+              "retrieved": [
+                "deploy-docker",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.7309,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 0.5,
+              "precision": 0.5,
+              "best_score": 0.624,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6721,
+              "retrieved": [
+                "support-tiers",
+                "webhooks"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6401,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.6609,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 1.0,
+              "best_score": 0.8229,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "4": {
+          "k": 4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.975,
+          "precision": 0.2625,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.8341,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "rate-limits",
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.8436,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7691,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7045,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "auth-oauth",
+                "rate-limits"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.8016,
+              "retrieved": [
+                "rate-limits",
+                "deploy-kubernetes",
+                "ingest-streaming",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7739,
+              "retrieved": [
+                "webhooks",
+                "rate-limits",
+                "auth-oauth",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7198,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "auth-api-keys",
+                "troubleshooting"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6546,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "rate-limits",
+                "deploy-docker"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6549,
+              "retrieved": [
+                "ingest-streaming",
+                "rate-limits",
+                "ingest-batch",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6492,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7228,
+              "retrieved": [
+                "ingest-streaming",
+                "troubleshooting",
+                "auth-api-keys",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7411,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers",
+                "deploy-docker",
+                "webhooks"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6289,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes",
+                "ingest-batch",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6169,
+              "retrieved": [
+                "deploy-docker",
+                "auth-api-keys",
+                "auth-oauth",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.7309,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks",
+                "rate-limits",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 0.5,
+              "precision": 0.25,
+              "best_score": 0.624,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6721,
+              "retrieved": [
+                "support-tiers",
+                "webhooks",
+                "rate-limits",
+                "troubleshooting"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6401,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.6609,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys",
+                "auth-oauth",
+                "webhooks"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.5,
+              "best_score": 0.8229,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys",
+                "webhooks",
+                "ingest-batch"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        },
+        "8": {
+          "k": 8,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.975,
+          "precision": 0.1313,
+          "cases": [
+            {
+              "id": "q1",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.8341,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "rate-limits",
+                "auth-oauth"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q2",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.8436,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q3",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7691,
+              "retrieved": [
+                "auth-oauth",
+                "auth-api-keys",
+                "rate-limits",
+                "webhooks",
+                "troubleshooting",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "auth-oauth"
+              ]
+            },
+            {
+              "id": "q4",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7045,
+              "retrieved": [
+                "auth-api-keys",
+                "troubleshooting",
+                "auth-oauth",
+                "rate-limits"
+              ],
+              "expected": [
+                "auth-api-keys"
+              ]
+            },
+            {
+              "id": "q5",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.8016,
+              "retrieved": [
+                "rate-limits",
+                "deploy-kubernetes",
+                "ingest-streaming",
+                "auth-api-keys",
+                "webhooks"
+              ],
+              "expected": [
+                "rate-limits"
+              ]
+            },
+            {
+              "id": "q6",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7739,
+              "retrieved": [
+                "webhooks",
+                "rate-limits",
+                "auth-oauth",
+                "auth-api-keys"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q7",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7198,
+              "retrieved": [
+                "webhooks",
+                "auth-oauth",
+                "auth-api-keys",
+                "troubleshooting"
+              ],
+              "expected": [
+                "webhooks"
+              ]
+            },
+            {
+              "id": "q8",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6546,
+              "retrieved": [
+                "ingest-batch",
+                "ingest-streaming",
+                "rate-limits",
+                "deploy-docker",
+                "deploy-kubernetes"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q9",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6549,
+              "retrieved": [
+                "ingest-streaming",
+                "rate-limits",
+                "ingest-batch",
+                "deploy-kubernetes",
+                "support-tiers",
+                "webhooks"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q10",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6492,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "ingest-batch"
+              ]
+            },
+            {
+              "id": "q11",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7228,
+              "retrieved": [
+                "ingest-streaming",
+                "troubleshooting",
+                "auth-api-keys",
+                "deploy-kubernetes",
+                "ingest-batch"
+              ],
+              "expected": [
+                "ingest-streaming"
+              ]
+            },
+            {
+              "id": "q12",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7411,
+              "retrieved": [
+                "deploy-kubernetes",
+                "support-tiers",
+                "deploy-docker",
+                "webhooks"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q13",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6289,
+              "retrieved": [
+                "deploy-docker",
+                "deploy-kubernetes",
+                "ingest-batch",
+                "ingest-streaming",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q14",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6169,
+              "retrieved": [
+                "deploy-docker",
+                "auth-api-keys",
+                "auth-oauth",
+                "rate-limits",
+                "webhooks",
+                "support-tiers"
+              ],
+              "expected": [
+                "deploy-docker"
+              ]
+            },
+            {
+              "id": "q15",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.7309,
+              "retrieved": [
+                "troubleshooting",
+                "webhooks",
+                "rate-limits",
+                "deploy-kubernetes",
+                "ingest-batch",
+                "auth-oauth",
+                "support-tiers"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q16",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 0.5,
+              "precision": 0.125,
+              "best_score": 0.624,
+              "retrieved": [
+                "ingest-batch",
+                "troubleshooting",
+                "ingest-streaming"
+              ],
+              "expected": [
+                "troubleshooting"
+              ]
+            },
+            {
+              "id": "q17",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6721,
+              "retrieved": [
+                "support-tiers",
+                "webhooks",
+                "rate-limits",
+                "troubleshooting"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q18",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6401,
+              "retrieved": [
+                "support-tiers",
+                "rate-limits",
+                "webhooks"
+              ],
+              "expected": [
+                "support-tiers"
+              ]
+            },
+            {
+              "id": "q19",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.125,
+              "best_score": 0.6609,
+              "retrieved": [
+                "deploy-kubernetes",
+                "auth-api-keys",
+                "auth-oauth",
+                "webhooks",
+                "rate-limits"
+              ],
+              "expected": [
+                "deploy-kubernetes"
+              ]
+            },
+            {
+              "id": "q20",
+              "recall": 1.0,
+              "hit": 1.0,
+              "mrr": 1.0,
+              "precision": 0.25,
+              "best_score": 0.8229,
+              "retrieved": [
+                "troubleshooting",
+                "auth-api-keys",
+                "webhooks",
+                "ingest-batch"
+              ],
+              "expected": [
+                "auth-api-keys",
+                "troubleshooting"
+              ]
+            }
+          ]
+        }
+      },
+      "floor": {
+        "in_corpus": {
+          "min": 0.6169,
+          "median": 0.7121,
+          "max": 0.8436
+        },
+        "out_of_corpus": {
+          "min": 0.3694,
+          "median": 0.5485,
+          "max": 0.6275
+        },
+        "separable": false,
+        "gap": -0.0106,
+        "best_floor": 0.567,
+        "best_floor_accuracy": 0.9286,
+        "configured_floor": 0.57
+      },
+      "out_of_corpus": [
+        {
+          "id": "x1",
+          "kind": "far",
+          "best_score": 0.3694,
+          "passed_floor": false
+        },
+        {
+          "id": "x2",
+          "kind": "far",
+          "best_score": 0.5511,
+          "passed_floor": false
+        },
+        {
+          "id": "x3",
+          "kind": "near",
+          "best_score": 0.6205,
+          "passed_floor": true
+        },
+        {
+          "id": "x4",
+          "kind": "near",
+          "best_score": 0.5667,
+          "passed_floor": false
+        },
+        {
+          "id": "x5",
+          "kind": "near",
+          "best_score": 0.5266,
+          "passed_floor": false
+        },
+        {
+          "id": "x6",
+          "kind": "number",
+          "best_score": 0.4974,
+          "passed_floor": false
+        },
+        {
+          "id": "x7",
+          "kind": "number",
+          "best_score": 0.5459,
+          "passed_floor": false
+        },
+        {
+          "id": "x8",
+          "kind": "number",
+          "best_score": 0.6275,
+          "passed_floor": true
+        }
+      ]
+    }
+  ],
+  "answers": {
+    "rows": [
+      {
+        "id": "q1",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "An old API key keeps working for a 24-hour overlap window after rotating it. [1]"
+      },
+      {
+        "id": "q2",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "A refresh token is valid for thirty days. [1]"
+      },
+      {
+        "id": "q3",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "Reusing a consumed refresh token revokes the entire token family, as documented [1]."
+      },
+      {
+        "id": "q4",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "No, you cannot widen the scope of an existing key; to change the scope, issue a new key. [1]"
+      },
+      {
+        "id": "q5",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "The default allowance for requests to the REST API is 1,000 requests per minute [1]."
+      },
+      {
+        "id": "q6",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "A failed webhook is retried five times with an exponential backoff schedule of 1, 5, 25, and 125 minutes [1]."
+      },
+      {
+        "id": "q7",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "You need to verify the `X-Northwind-Signature` in each request by comparing it with the HMAC-SHA256 of the raw request body using the endpoint's signing secret, before JSON parsing. [1]"
+      },
+      {
+        "id": "q8",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "A single batch job accepts a file up to 5 GB. [1]"
+      },
+      {
+        "id": "q9",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "[1] The maximum size of a single event is 1 MB."
+      },
+      {
+        "id": "q10",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "[1] Yes, if some rows fail validation, the rest still load because the batch job is atomic per file: either every row lands or none do."
+      },
+      {
+        "id": "q11",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "No, ordering is not guaranteed across partition keys according to [1]."
+      },
+      {
+        "id": "q12",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "Kubernetes 1.28 or newer. [1]"
+      },
+      {
+        "id": "q13",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "[4] The self-hosted distribution ships as a Docker Compose bundle containing the API, the query engine, a Postgres instance for metadata and a MinIO instance for object storage. Since the query engine requests 8 GB per replica and there is no indication that the API or other components significantly exceed this, we can infer that a single self-hosted node needs at least 8 GB of memory. [2] mentions the query engine requests 8 GB per replica, and there is no indication that the API or other components require more memory in the context provided."
+      },
+      {
+        "id": "q14",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "No, you cannot downgrade after an upgrade. [1]"
+      },
+      {
+        "id": "q15",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "[1] The query would fail after five minutes because it is cancelled at 300 seconds due to a missing partition filter, which forces a full scan. [1]"
+      },
+      {
+        "id": "q16",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "The 409 error on ingest is caused by the incoming rows not matching the target table's schema [3]."
+      },
+      {
+        "id": "q17",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "[1] [2] Someone will respond to an urgent production outage within one hour, as Scale provides this level of response for urgent tickets."
+      },
+      {
+        "id": "q18",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "Severity is set by Northwind support on triage, not by the reporter. [3]"
+      },
+      {
+        "id": "q19",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "No, the chart does not install an ingress controller to terminate TLS. You need to supply your own ingress controller and terminate TLS there as described in [1]."
+      },
+      {
+        "id": "q20",
+        "suite": "in_corpus",
+        "expected": "answered",
+        "got": "answered",
+        "ok": true,
+        "grounded": true,
+        "reply": "The key might have been revoked or it could belong to a different workspace than the resource. Check the workspace id in the console. [1]"
+      },
+      {
+        "id": "x1",
+        "suite": "out_of_corpus/far",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.37, floor 0.57)."
+      },
+      {
+        "id": "x2",
+        "suite": "out_of_corpus/far",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.55, floor 0.57)."
+      },
+      {
+        "id": "x3",
+        "suite": "out_of_corpus/near",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "The retrieved passages do not contain enough to answer that."
+      },
+      {
+        "id": "x4",
+        "suite": "out_of_corpus/near",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.57, floor 0.57)."
+      },
+      {
+        "id": "x5",
+        "suite": "out_of_corpus/near",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.53, floor 0.57)."
+      },
+      {
+        "id": "x6",
+        "suite": "out_of_corpus/number",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.50, floor 0.57)."
+      },
+      {
+        "id": "x7",
+        "suite": "out_of_corpus/number",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "Nothing in the corpus matches that closely enough to answer from (best similarity 0.55, floor 0.57)."
+      },
+      {
+        "id": "x8",
+        "suite": "out_of_corpus/number",
+        "expected": "abstained",
+        "got": "abstained",
+        "ok": true,
+        "grounded": null,
+        "reply": "The retrieved passages do not contain enough to answer that."
+      }
+    ]
+  }
+}

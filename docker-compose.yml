@@ -1,0 +1,48 @@
+# One command brings up the vector store and the API:
+#
+#     docker compose up -d --build
+#     docker compose run --rm api python -m rag_eval.ingest --chunker recursive
+#
+# The language models deliberately stay on the host. Ollama inside this VM gets no Metal
+# GPU, which makes a 7B model roughly an order of magnitude slower; the API reaches the
+# host through host.docker.internal instead.
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      # The image has no curl or wget, so ask the TCP port directly.
+      test: ["CMD-SHELL", "timeout 3 bash -c '</dev/tcp/localhost/6333' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+
+  api:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      RAG_QDRANT_URL: http://qdrant:6333
+      RAG_OLLAMA_URL: http://host.docker.internal:11434
+      RAG_COLLECTION: ${RAG_COLLECTION:-northwind}
+      RAG_CHUNKER: ${RAG_CHUNKER:-recursive}
+      RAG_TOP_K: ${RAG_TOP_K:-4}
+      RAG_SCORE_FLOOR: ${RAG_SCORE_FLOOR:-0.57}
+      RAG_EMBED_MODEL: ${RAG_EMBED_MODEL:-nomic-embed-text}
+      RAG_CHAT_MODEL: ${RAG_CHAT_MODEL:-qwen2.5:7b-instruct}
+    extra_hosts:
+      # Docker Desktop provides this name already; Colima and plain Linux need it mapped.
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      qdrant:
+        condition: service_healthy
+
+volumes:
+  qdrant_data:
